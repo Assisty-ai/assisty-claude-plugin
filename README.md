@@ -106,6 +106,10 @@ service.
 
 Assisty's privacy policy: https://www.assisty.ai/privacy.html
 
+## Licence
+
+MIT: see `LICENSE`.
+
 ## Support
 
 Ask Assisty support from your Assisty dashboard, write to

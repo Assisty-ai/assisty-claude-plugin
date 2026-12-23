@@ -9,6 +9,7 @@
     {
       "name": "assisty",
       "source": "./",
+      "license": "MIT",
       "description": "Weekly inventory and purchasing jobs for a Shopify store on Assisty, with the Assisty connector."
     }
   ]
