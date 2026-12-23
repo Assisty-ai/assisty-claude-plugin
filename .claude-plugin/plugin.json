@@ -1,0 +1,16 @@
+{
+  "name": "assisty",
+  "displayName": "Assisty",
+  "version": "0.1.0",
+  "description": "Weekly inventory and purchasing jobs for a Shopify store on Assisty: reorder review with an optional draft purchase order, stockout-risk check, overdue and awaiting-approval purchase order follow-up, and a sales and margin report. Uses the Assisty connector.",
+  "author": {
+    "name": "Assisty",
+    "url": "https://assisty.ai"
+  },
+  "homepage": "https://assisty.ai",
+  "privacyPolicyUrl": "https://www.assisty.ai/privacy.html",
+  "keywords": ["shopify", "inventory", "purchasing", "reorder", "forecasting", "sales"],
+  "network": {
+    "hosts": ["mcp.assisty.ai"]
+  }
+}

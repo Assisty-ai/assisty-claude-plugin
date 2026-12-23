@@ -1,0 +1,15 @@
+{
+  "name": "assisty",
+  "description": "Assisty's own plugin marketplace.",
+  "owner": {
+    "name": "Assisty",
+    "url": "https://assisty.ai"
+  },
+  "plugins": [
+    {
+      "name": "assisty",
+      "source": "./",
+      "description": "Weekly inventory and purchasing jobs for a Shopify store on Assisty, with the Assisty connector."
+    }
+  ]
+}
