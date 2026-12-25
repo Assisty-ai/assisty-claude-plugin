@@ -12,10 +12,11 @@ to present the answer:
 | `purchase-order-follow-up` | Purchase orders whose delivery is overdue and orders created by PO automation that wait for approval, with what is still to receive and a reminder text for the supplier. |
 | `sales-margin-report` | Sales, orders, discounts, returns, gross profit and margin for a period, with the share of sales that has a recorded cost stated every time a margin is quoted. |
 
-You need an Assisty account for your Shopify store, with the Assisty
-connection (MCP) turned on for the store. Forecasting, reorder, stock and
-sales tools depend on your Assisty plan; when a tool is not in your plan,
-Claude says so and carries on with the rest.
+You need Assisty installed on your Shopify store, with AI assistants turned
+on for the store in Assisty (**Settings > Connected assistants**), and a
+Shopify login that can open Assisty in the store's Shopify admin.
+Forecasting, reorder, stock and sales tools depend on your Assisty plan; when
+a tool is not in your plan, Claude says so and carries on with the rest.
 
 ## Install
 
@@ -25,13 +26,15 @@ Claude says so and carries on with the rest.
    the listing is live, select **Add > Add marketplace** and enter this
    repository's address, then install **Assisty** from it.
 2. On the plugin's page, under **Connectors**, add or connect the Assisty
-   connector. Sign in with your Assisty account and choose what Claude may
-   do: read your store's data, and optionally create drafts.
+   connector. Shopify opens: sign in if it asks you to, and pick your store
+   under **Your stores**. Assisty's page then opens inside the Shopify admin.
+   Choose what Claude may do (read your store's data, and optionally prepare
+   drafts) and click **Allow**. You return to Claude.
 3. Start a conversation and ask one of the questions below.
 
 On Team and Enterprise plans an Owner adds the connector for the
-organization first; each member then connects with their own Assisty
-account.
+organization first; each member then connects and approves in the Shopify
+admin with their own Shopify login.
 
 ### Claude Code
 
@@ -40,8 +43,9 @@ claude plugin marketplace add assisty-ai/assisty-claude-plugin
 claude plugin install assisty@assisty
 ```
 
-Start a session, run `/mcp`, select `assisty` and sign in. The skills are
-available as `/assisty:weekly-reorder-review`,
+Start a session, run `/mcp`, select `assisty` and authenticate: your browser
+opens Shopify, where you pick the store and click **Allow** as above. The
+skills are available as `/assisty:weekly-reorder-review`,
 `/assisty:stockout-risk-check`, `/assisty:purchase-order-follow-up` and
 `/assisty:sales-margin-report`, and Claude also picks them up from plain
 questions.
